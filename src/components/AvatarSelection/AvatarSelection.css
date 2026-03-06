@@ -1,0 +1,107 @@
+.avatar-selection-screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(ellipse at center, rgba(10,15,30,0.95) 0%, rgba(0,0,0,0.98) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  backdrop-filter: blur(20px);
+}
+
+.avatar-selection-content {
+  text-align: center;
+  max-width: 800px;
+  padding: 40px;
+}
+
+.avatar-selection-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 15px;
+  letter-spacing: -1px;
+}
+
+.avatar-selection-content p {
+  font-size: 18px;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.avatar-option {
+  background: rgba(255,255,255,0.05);
+  border: 3px solid rgba(255,255,255,0.2);
+  border-radius: 20px;
+  padding: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(20px);
+}
+
+.avatar-option:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: rgba(0,200,255,0.5);
+  transform: translateY(-5px);
+}
+
+.avatar-option.selected {
+  background: rgba(0,200,255,0.15);
+  border-color: rgba(0,200,255,0.8);
+  box-shadow: 0 0 30px rgba(0,200,255,0.3);
+}
+
+.avatar-emoji {
+  font-size: 72px;
+  margin-bottom: 10px;
+}
+
+.avatar-label {
+  color: rgba(255,255,255,0.8);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.confirm-avatar-btn {
+  padding: 18px 60px;
+  font-size: 20px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #00c8ff, #0080ff);
+  border: none;
+  border-radius: 15px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 10px 30px rgba(0,200,255,0.3);
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.confirm-avatar-btn.enabled {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.confirm-avatar-btn.enabled:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(0,200,255,0.5);
+}
+
+.selection-hint {
+  color: rgba(255,255,255,0.5);
+  font-size: 14px;
+  margin-top: 15px;
+  font-style: italic;
+}
